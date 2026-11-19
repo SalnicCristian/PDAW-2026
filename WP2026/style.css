@@ -1072,6 +1072,11 @@ main section .pc_list {
     header section#hero .engine_tile {
         height: 140px;
     }
+
+    header section#hero .engine_logo {
+        width: 100%;
+        height: 220px;
+    }
 }
 
 @media (max-width: 600px) {
@@ -1323,5 +1328,14 @@ main section .pc_list {
 
     main section .send_button {
         align-self: stretch;
+    }
+
+    header section#hero.about_hero #popup a.button {
+        display: block;
+        text-align: center;
+    }
+
+    main section .pc_list {
+        font-size: 16px;
     }
 }
