@@ -897,6 +897,12 @@ main section .pc_list {
     line-height: 1.7;
 }
 
+main section#visit a.button,
+header section#hero #popup a.button {
+    box-sizing: border-box;
+    max-width: 100%;
+}
+
 @media (max-width: 1100px) {
     header nav .navigation_bar {
         margin-left: 32px;
