@@ -914,6 +914,15 @@ main section .send_button:hover {
     main section .popular {
         width: 100%;
     }
+
+    main section .contact_layout {
+        flex-direction: column;
+    }
+
+    main section .contact_cards,
+    main section .contact_form {
+        width: 100%;
+    }
 }
 
 @media (max-width: 768px) {
@@ -1243,5 +1252,15 @@ main section .send_button:hover {
 
     main section .popular {
         padding: 20px;
+    }
+
+    main section .contact_card,
+    main section .contact_form {
+        border-radius: 16px;
+        padding: 20px;
+    }
+
+    main section .send_button {
+        align-self: stretch;
     }
 }
