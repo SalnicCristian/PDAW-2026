@@ -836,6 +836,67 @@ main section .send_button:hover {
     box-shadow: 0 0 24px red;
 }
 
+header section#hero .slider .slide {
+    pointer-events: none;
+}
+
+header section#hero .slider .slide.active {
+    pointer-events: auto;
+}
+
+header section#hero .slider .slide .slide_link {
+    display: contents;
+}
+
+header section#hero.about_hero #popup a.button {
+    display: inline-block;
+    margin-top: 28px;
+}
+
+header section#hero .engine_logo {
+    width: 40%;
+    height: 320px;
+    margin-left: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: black;
+    border: solid 2px red;
+    border-radius: 24px;
+}
+
+header section#hero .engine_logo img {
+    max-width: 50%;
+    max-height: 60%;
+    object-fit: contain;
+}
+
+main section#unity_facts {
+    background: linear-gradient(180deg, black, #1a0000);
+}
+
+main section#proscons {
+    background: linear-gradient(180deg, black, #1a0000);
+}
+
+main section .game_placeholder {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(135deg, #1a0000, #5c0000);
+    border-radius: 20px 20px 0 0;
+}
+
+main section .pc_list {
+    margin: 12px 0 0;
+    padding-left: 20px;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
 @media (max-width: 1100px) {
     header nav .navigation_bar {
         margin-left: 32px;
