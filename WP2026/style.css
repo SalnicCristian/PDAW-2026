@@ -783,6 +783,14 @@ main section .popular li span {
     main section .profile_card {
         width: 100%;
     }
+
+    main section .forum_layout {
+        flex-direction: column;
+    }
+
+    main section .popular {
+        width: 100%;
+    }
 }
 
 @media (max-width: 768px) {
@@ -1087,5 +1095,30 @@ main section .popular li span {
     header section#hero .engine_tile {
         height: 110px;
         border-radius: 16px;
+    }
+
+    main section .forum_head {
+        display: none;
+    }
+
+    main section .thread {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 16px;
+        padding: 16px;
+    }
+
+    main section .thread_title {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    main section .forum_list,
+    main section .popular {
+        border-radius: 16px;
+    }
+
+    main section .popular {
+        padding: 20px;
     }
 }
