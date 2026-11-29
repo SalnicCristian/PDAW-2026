@@ -587,6 +587,132 @@ main section .team_row {
     margin-top: 64px;
 }
 
+main section#forum {
+    background: linear-gradient(180deg, black, #1a0000);
+}
+
+main section#rules {
+    background: linear-gradient(180deg, #1a0000, black);
+}
+
+main section .forum_layout {
+    display: flex;
+    gap: 48px;
+    align-items: flex-start;
+}
+
+main section .forum_list {
+    flex: 1;
+    min-width: 0;
+    background: black;
+    border: solid 1px #5c0000;
+    border-radius: 24px;
+    overflow: hidden;
+}
+
+main section .forum_head,
+main section .thread {
+    display: grid;
+    grid-template-columns: 1fr 120px 110px 64px 64px;
+    gap: 16px;
+    align-items: center;
+    padding: 20px 28px;
+    font-size: 16px;
+    color: white;
+}
+
+main section .forum_head {
+    font-weight: bold;
+    border-bottom: solid 2px red;
+}
+
+main section .thread {
+    border-top: solid 1px #5c0000;
+    font-weight: normal;
+}
+
+main section .forum_head+.thread {
+    border-top: none;
+}
+
+main section .thread:hover {
+    background: #1a0000;
+    color: white;
+}
+
+main section .thread_title {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+main section .thread:hover .thread_title {
+    color: red;
+}
+
+main section .thread_user,
+main section .thread_time {
+    color: gray;
+}
+
+main section .vote {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+main section .vote .icon {
+    width: 18px;
+    height: 18px;
+    fill: white;
+}
+
+main section .vote .icon.down {
+    transform: rotate(180deg);
+    fill: gray;
+}
+
+main section .popular {
+    width: 320px;
+    flex-shrink: 0;
+    box-sizing: border-box;
+    padding: 28px;
+    background: black;
+    border: solid 1px #5c0000;
+    border-radius: 24px;
+}
+
+main section .popular_title {
+    font-size: 24px;
+    font-weight: bold;
+    padding-bottom: 16px;
+    border-bottom: solid 2px red;
+}
+
+main section .popular ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+main section .popular li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 16px 0;
+    border-top: solid 1px #5c0000;
+}
+
+main section .popular li:first-child {
+    border-top: none;
+}
+
+main section .popular li span {
+    color: gray;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
 @media (max-width: 1100px) {
     header nav .navigation_bar {
         margin-left: 32px;
