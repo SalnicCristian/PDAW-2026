@@ -338,7 +338,7 @@ main section .game img {
     object-fit: cover;
 }
 
-main section .game div{
+main section .game div {
     padding: 24px;
 }
 
@@ -453,6 +453,11 @@ header section#hero .slider .dot:hover {
         gap: 40px;
     }
 
+    .section_titles {
+        font-size: 40px;
+    }
+
+
     main section {
         padding: 64px;
     }
@@ -468,21 +473,107 @@ header section#hero .slider .dot:hover {
     }
 }
 
-@media (max-width: 600px) {
+@media (max-width: 768px) {
+    header nav {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        align-items: center;
+        column-gap: 24px;
+        row-gap: 12px;
+        height: auto;
+        padding: 12px 24px;
+    }
+
+    header nav>a {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    header nav img {
+        display: block;
+    }
+
+    header nav .navigation_icons {
+        grid-column: 2;
+        grid-row: 1;
+        justify-self: end;
+        margin-left: 0;
+    }
+
     header nav .navigation_bar {
-        margin-left: 16px;
-        margin-right: 16px;
+        grid-column: 1;
+        grid-row: 2;
+        margin: 0;
+    }
+
+    header nav .search_box {
+        grid-column: 2;
+        grid-row: 2;
+        max-width: none;
+        padding-right: 0;
+    }
+
+    header nav .search_box .search_button {
+        right: 14px;
+    }
+
+    header nav div ul {
+        gap: 24px;
+        font-size: 18px;
     }
 
     header section#hero {
         flex-direction: column;
         height: auto;
-        gap: 32px;
-        padding: 32px 16px;
+        gap: 40px;
+        padding: 48px 32px;
     }
 
     header section#hero #popup {
         width: 100%;
+    }
+
+    header section#hero .slider {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    main section {
+        padding: 56px 32px;
+    }
+
+    footer {
+        padding: 32px;
+    }
+}
+
+@media (max-width: 600px) {
+    header nav {
+        position: static;
+        padding: 12px 16px;
+        column-gap: 16px;
+    }
+
+    header nav img {
+        height: 28px;
+    }
+
+    header nav div ul {
+        gap: 16px;
+        font-size: 16px;
+    }
+
+    header nav .navigation_icons ul {
+        gap: 16px;
+    }
+
+    header nav .search_bar input {
+        padding: 0 44px 0 16px;
+    }
+
+    header section#hero {
+        gap: 32px;
+        padding: 32px 16px;
     }
 
     header section#hero #popup .title {
@@ -494,28 +585,108 @@ header section#hero .slider .dot:hover {
     }
 
     header section#hero #popup .button {
+        width: 100%;
         font-size: 18px;
-        padding: 16px 32px;
+        padding: 16px 24px;
+        border-radius: 16px;
+        margin-top: 8px;
     }
 
     header section#hero .slider {
-        width: 100%;
         height: 260px;
-        margin-left: 0;
+        border-radius: 16px;
     }
 
-    header nav div ul {
-        gap: 16px;
+    header section#hero .slider .slide {
+        box-sizing: border-box;
+        padding-bottom: 32px;
+    }
+
+    header section#hero .slider .slide p {
+        font-size: 20px;
+        margin-top: 12px;
+    }
+
+    header section#hero .slider .dots {
+        bottom: 12px;
     }
 
     main section {
-        padding: 48px 16px;
+        padding: 40px 16px;
     }
 
-    main section .engine_table th,
-    main section .engine_table td {
-        padding: 16px;
+    main section p {
         font-size: 16px;
+    }
+
+    main section .section_text {
+        margin-bottom: 24px;
+    }
+
+    .section_titles {
+        font-size: 30px;
+        margin-bottom: 12px;
+    }
+
+    main section .engine_table,
+    main section .engine_table tbody,
+    main section .engine_table tr,
+    main section .engine_table td {
+        display: block;
+    }
+
+    main section .engine_table thead {
+        display: none;
+    }
+
+    main section .engine_table {
+        border-radius: 16px;
+    }
+
+    main section .engine_table tbody tr+tr {
+        border-top: solid 1px #5c0000;
+    }
+
+    main section .engine_table td {
+        border-top: none;
+        font-size: 16px;
+        padding: 16px;
+    }
+
+    main section .engine_table th:first-child,
+    main section .engine_table td:first-child {
+        width: auto;
+        font-size: 18px;
+        padding-bottom: 0;
+    }
+
+    main section .engine_table tbody tr td:last-child {
+        padding-top: 8px;
+    }
+
+    main section .game div {
+        padding: 16px;
+    }
+
+    main section .game,
+    main section .game img {
+        border-radius: 16px;
+    }
+
+    main section .game img {
+        border-radius: 16px 16px 0 0;
+    }
+
+    main section .why_item {
+        padding-left: 16px;
+    }
+
+    main section#visit .button {
+        display: block;
+        width: 100%;
+        font-size: 18px;
+        padding: 16px 24px;
+        border-radius: 16px;
     }
 
     footer {
@@ -526,4 +697,45 @@ header section#hero .slider .dot:hover {
         flex-direction: column;
         gap: 16px;
     }
+
+    footer .footer_top ul {
+        gap: 24px;
+    }
+
+    footer .copyright {
+        text-align: center;
+        margin-top: 16px;
+    }
+
+    header nav {
+        height: auto;
+        flex-wrap: wrap;
+        row-gap: 12px;
+    }
+
+    header nav .navigation_bar {
+        margin: 0;
+    }
+
+    header nav .search_box {
+        max-width: none;
+        padding-right: 0;
+    }
+
+    header nav .search_box .search_button {
+        right: 16px;
+    }
+
+    header section#hero {
+        flex-direction: column;
+        height: auto;
+    }
+
+    header section#hero #popup,
+    header section#hero .slider {
+        width: 100%;
+        box-sizing: border-box;
+        margin-left: 0;
+    }
+
 }
