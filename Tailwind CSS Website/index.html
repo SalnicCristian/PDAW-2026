@@ -8,9 +8,9 @@
     <link href="./src/output.css" rel="stylesheet">
 </head>
 
-<body>
+<body class="font-jost">
     <nav
-        class="fixed top-0 left-0 z-50 h-16 w-full items-center flex justify-around bg-[rgb(249,255,252)]/70 font-jost backdrop-blur-md text-slate-700 border-b border-cyan-200/60">
+        class="fixed top-0 left-0 z-50 h-16 w-full items-center flex justify-around bg-[rgb(249,255,252)]/70 backdrop-blur-md text-slate-700 border-b border-cyan-200/60">
 
         <a href="#" class="flex items-center gap-4"><img class="size-10" src="./images/logo.svg" alt="CachyOS Logo">
             <h1 class="text-slate-800 text-2xl font-semibold">CachyInfo</h1>
@@ -30,7 +30,7 @@
         </ul>
     </nav>
 
-    <main class="font-jost">
+    <main>
         <section id="hero"
             class="bg-linear-180 from-cyan-200 to bg-white h-172 flex justify-center items-center flex-col gap-y-6 ">
             <div class="flex items-center gap-4">
@@ -112,44 +112,44 @@
                         <div
                             class="flex items-center justify-between rounded-lg border border-cyan-200 bg-white/80 px-5 py-4">
                             <div>
-                                <h3>Processor</h3>
+                                <h3 class="text-slate-600">Processor</h3>
                             </div>
 
                             <div>
-                                <h4>64-bit x86-64 CPU</h4>
-                            </div>
-                        </div>
-
-                        <div
-                            class="flex items-center justify-between rounded-lg border border-cyan-200 bg-white/80 px-5 py-4">
-                            <div>
-                                <h3>Memory</h3>
-                            </div>
-
-                            <div>
-                                <h4>3 GB RAM</h4>
+                                <h4 class="font-semibold">64-bit x86-64 CPU</h4>
                             </div>
                         </div>
 
                         <div
                             class="flex items-center justify-between rounded-lg border border-cyan-200 bg-white/80 px-5 py-4">
                             <div>
-                                <h3>Storage</h3>
+                                <h3 class="text-slate-600">Memory</h3>
                             </div>
 
                             <div>
-                                <h4>30 GB (HDD or SSD)</h4>
+                                <h4 class="font-semibold">3 GB RAM</h4>
                             </div>
                         </div>
 
                         <div
                             class="flex items-center justify-between rounded-lg border border-cyan-200 bg-white/80 px-5 py-4">
                             <div>
-                                <h3>Internet</h3>
+                                <h3 class="text-slate-600">Storage</h3>
                             </div>
 
                             <div>
-                                <h4>Stable connection</h4>
+                                <h4 class="font-semibold">30 GB (HDD or SSD)</h4>
+                            </div>
+                        </div>
+
+                        <div
+                            class="flex items-center justify-between rounded-lg border border-cyan-200 bg-white/80 px-5 py-4">
+                            <div>
+                                <h3 class="text-slate-600">Internet</h3>
+                            </div>
+
+                            <div>
+                                <h4 class="font-semibold">Stable connection</h4>
                             </div>
                         </div>
                     </div>
@@ -160,11 +160,31 @@
                         alt="The CachyOS desktop">
                 </div>
             </div>
-        </section>
-
-        <section class="bg-cyan-300 h-86">
 
         </section>
+
+        <section id="download" class="bg-cyan-300 h-70 flex flex-col justify-center items-center text-center">
+            <div class="space-y-3">
+                <div>
+                    <h2 class="text-4xl font-semibold">Ready to try CachyOS?</h2>
+                </div>
+
+                <div>
+                    <h3 class="text-slate-800 max-w-90">Grab the ISO, write it to a USB stick and you're a few minutes from a faster desktop.</h3>
+                </div>
+            </div>
+
+            <div class="flex flex-row mt-12 gap-x-4">
+                <div>
+                    <a href="https://cachyos.org/download/" target="_blank" class="rounded-lg bg-slate-900 px-8 py-3 font-medium text-white">Download</a>
+                </div>
+
+                <div>
+                    <a href="https://wiki.cachyos.org" target="_blank" class="border rounded-lg border-slate-900 px-8 py-3 font-medium text-slate-900">Find out more</a>
+                </div>
+            </div>
+        </section>
+
     </main>
 
     <footer class="h-96 bg-white">
