@@ -10,25 +10,49 @@
 
 <body class="font-jost">
     <nav
-        class="fixed top-0 left-0 z-50 w-full border-b border-cyan-200/60 px-6 bg-[rgb(249,255,252)]/70 backdrop-blur-md text-slate-700">
+        class="fixed top-0 left-0 z-50 w-full border-b border-cyan-200/60 px-6 bg-[rgb(249,255,252)]/90 backdrop-blur-md text-slate-700">
         <div class="mx-auto flex h-16 max-w-6xl items-center justify-between">
 
-            <a href="#" class="flex items-center gap-3"><img class="size-9 sm:size-10" src="./images/logo.svg"
-                    alt="CachyOS Logo">
+            <a href="./index.html" class="flex items-center gap-3"><img class="size-9 sm:size-10"
+                    src="./images/logo.svg" alt="CachyOS Logo">
                 <h1 class="text-slate-800 text-2xl font-semibold sm:block">CachyInfo</h1>
             </a>
 
             <ul class="flex items-center gap-1 font-medium sm:gap-4 lg:gap-8">
-                <li class="hidden sm:block"><a href="#">Home</a></li>
-                <li class="hidden sm:block"><a href="#">News</a></li>
-                <li class="hidden sm:block"><a href="#">Help</a></li>
-                <li><a href="#" class="bg-cyan-500 px-4 py-1.5 rounded-lg text-white">Download</a></li>
+                <li class="hidden sm:block"><a href="./index.html">Home</a></li>
+                <li class="hidden sm:block"><a href="./news.html">News</a></li>
+                <li class="hidden sm:block"><a href="./help.html">Help</a></li>
+                <li class="hidden sm:block"><a href="./forums.html">Forums</a></li>
+                <li><a href="./download.html" class="bg-cyan-500 px-4 py-1.5 rounded-lg text-white">Download</a></li>
                 <li><a href="https://github.com/CachyOS" target="_blank" aria-label="CachyOS on GitHub" class="px-2">
                         <svg class="size-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                             <path
                                 d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
                         </svg>
                     </a></li>
+
+                <li class="sm:hidden">
+                    <button id="menu-button" type="button" aria-label="Toggle menu" aria-expanded="false"
+                        aria-controls="mobile-menu" class="p-2 rounded-lg">
+                        <svg id="icon-open" class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                            <path d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                        <svg id="icon-close" class="size-6 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                            <path d="M6 6l12 12M18 6L6 18" />
+                        </svg>
+                    </button>
+                </li>
+            </ul>
+        </div>
+
+        <div id="mobile-menu" class="hidden sm:hidden border-t border-cyan-200/60 py-3">
+            <ul class="flex flex-col font-medium">
+                <li><a href="./index.html" class="block px-2 py-3">Home</a></li>
+                <li><a href="./news.html" class="block px-2 py-3">News</a></li>
+                <li><a href="./help.html" class="block px-2 py-3">Help</a></li>
+                <li><a href="./forums.html" class="block px-2 py-3">Forums</a></li>
             </ul>
         </div>
     </nav>
