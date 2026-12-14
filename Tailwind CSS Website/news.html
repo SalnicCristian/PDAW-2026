@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News - CachyInfo.com</title>
+    <link href="./src/output.css" rel="stylesheet">
+</head>
+
+<body class="font-jost">
+    <nav
+        class="fixed top-0 left-0 z-50 w-full border-b border-cyan-200/60 px-6 bg-[rgb(249,255,252)]/90 backdrop-blur-md text-slate-700">
+        <div class="mx-auto flex h-16 max-w-6xl items-center justify-between">
+
+            <a href="./index.html" class="flex items-center gap-3"><img class="size-9 sm:size-10"
+                    src="./images/logo.svg" alt="CachyOS Logo">
+                <h1 class="text-slate-800 text-2xl font-semibold sm:block">CachyInfo</h1>
+            </a>
+
+            <ul class="flex items-center gap-1 font-medium sm:gap-4 lg:gap-8">
+                <li class="hidden sm:block"><a href="./index.html">Home</a></li>
+                <li class="hidden sm:block"><a href="./news.html">News</a></li>
+                <li class="hidden sm:block"><a href="./help.html">Help</a></li>
+                <li class="hidden sm:block"><a href="./forums.html">Forums</a></li>
+                <li><a href="./download.html" class="bg-cyan-500 px-4 py-1.5 rounded-lg text-white">Download</a></li>
+                <li><a href="https://github.com/CachyOS" target="_blank" aria-label="CachyOS on GitHub" class="px-2">
+                        <svg class="size-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path
+                                d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                        </svg>
+                    </a></li>
+
+                <li class="sm:hidden">
+                    <button id="menu-button" type="button" aria-label="Toggle menu" aria-expanded="false"
+                        aria-controls="mobile-menu" class="p-2 rounded-lg">
+                        <svg id="icon-open" class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                            <path d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                        <svg id="icon-close" class="size-6 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                            <path d="M6 6l12 12M18 6L6 18" />
+                        </svg>
+                    </button>
+                </li>
+            </ul>
+        </div>
+
+        <div id="mobile-menu" class="hidden sm:hidden border-t border-cyan-200/60 py-3">
+            <ul class="flex flex-col font-medium">
+                <li><a href="./index.html" class="block px-2 py-3">Home</a></li>
+                <li><a href="./news.html" class="block px-2 py-3">News</a></li>
+                <li><a href="./help.html" class="block px-2 py-3">Help</a></li>
+                <li><a href="./forums.html" class="block px-2 py-3">Forums</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section
+            class="bg-linear-180 bg-slate-900 min-h-80 pt-16 px-6 flex justify-center items-center flex-col gap-y-4 text-center">
+            <h1 class="font-bold text-5xl sm:text-6xl text-white">CachyOS News</h1>
+            <h2 class="text-emerald-300 text-lg sm:text-2xl max-w-180">The latest releases, updates and community
+                stories.</h2>
+        </section>
+
+        <section class="bg-slate-100 px-6 py-24">
+            <div class="mx-auto flex max-w-4xl flex-col">
+                <div class="flex flex-col gap-y-2 mb-12 sm:mb-16">
+                    <h2 class="text-3xl sm:text-4xl font-semibold text-slate-800">Latest news</h2>
+                    <h3 class="text-slate-600">Catch up on what's new in the CachyOS world.</h3>
+                </div>
+
+                <div class="flex flex-col gap-6">
+                    <a href="#"
+                        class="flex flex-col sm:flex-row overflow-hidden rounded-lg border border-slate-200 bg-white hover:shadow-lg">
+                        <img class="h-48 w-full sm:h-auto sm:w-64 lg:w-72 object-cover bg-slate-200"
+                            src="./images/news1.jpg" alt="New monthly ISO released">
+                        <div class="p-6 sm:p-8">
+                            <p class="text-sm font-medium text-emerald-600 pb-2">Release &middot; December 2026</p>
+                            <h2 class="text-2xl font-semibold pb-2 text-slate-800">New monthly ISO released</h2>
+                            <h3 class="text-slate-600">A fresh installer image with updated kernels and drivers is now
+                                available for download.</h3>
+                        </div>
+                    </a>
+
+                    <a href="#"
+                        class="flex flex-col sm:flex-row overflow-hidden rounded-lg border border-slate-200 bg-white hover:shadow-lg">
+                        <img class="h-48 w-full sm:h-auto sm:w-64 lg:w-72 object-cover bg-slate-200"
+                            src="./images/news2.jpg" alt="Scheduler improvements">
+                        <div class="p-6 sm:p-8">
+                            <p class="text-sm font-medium text-emerald-600 pb-2">Kernel &middot; December 2026</p>
+                            <h2 class="text-2xl font-semibold pb-2 text-slate-800">Scheduler improvements land</h2>
+                            <h3 class="text-slate-600">The latest kernel brings smoother desktop performance when the
+                                system is under heavy load.</h3>
+                        </div>
+                    </a>
+
+                    <a href="#"
+                        class="flex flex-col sm:flex-row overflow-hidden rounded-lg border border-slate-200 bg-white hover:shadow-lg">
+                        <img class="h-48 w-full sm:h-auto sm:w-64 lg:w-72 object-cover bg-slate-200"
+                            src="./images/news3.jpg" alt="Easier gaming setup">
+                        <div class="p-6 sm:p-8">
+                            <p class="text-sm font-medium text-emerald-600 pb-2">Gaming &middot; November 2026</p>
+                            <h2 class="text-2xl font-semibold pb-2 text-slate-800">Easier gaming setup</h2>
+                            <h3 class="text-slate-600">Gaming tools and graphics drivers are now simpler to install
+                                straight from the welcome app.</h3>
+                        </div>
+                    </a>
+
+                    <a href="#"
+                        class="flex flex-col sm:flex-row overflow-hidden rounded-lg border border-slate-200 bg-white hover:shadow-lg">
+                        <img class="h-48 w-full sm:h-auto sm:w-64 lg:w-72 object-cover bg-slate-200"
+                            src="./images/news4.jpg" alt="Community milestone">
+                        <div class="p-6 sm:p-8">
+                            <p class="text-sm font-medium text-emerald-600 pb-2">Community &middot; November 2026</p>
+                            <h2 class="text-2xl font-semibold pb-2 text-slate-800">Community milestone reached</h2>
+                            <h3 class="text-slate-600">The CachyOS community keeps growing, with more users and
+                                contributors joining every week.</h3>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-linear-180 from-slate-100 to-emerald-100 px-6 py-24">
+            <div class="mx-auto flex max-w-4xl flex-col">
+                <div class="flex flex-col gap-y-2 mb-10 sm:mb-16">
+                    <h2 class="text-3xl sm:text-4xl font-semibold text-slate-800">What people are searching for</h2>
+                    <h3 class="text-slate-600">Monthly searches for CachyOS related words (sample data).</h3>
+                </div>
+
+                <div class="space-y-3">
+                    <div class="rounded-lg border border-emerald-200 bg-white px-5 py-4">
+                        <div class="flex items-center justify-between gap-4 mb-2">
+                            <h3 class="text-slate-600">cachyos</h3>
+                            <h4 class="font-semibold">74,000</h4>
+                        </div>
+                        <div class="h-2 w-full rounded-full bg-emerald-100">
+                            <div class="h-2 w-full rounded-full bg-emerald-500"></div>
+                        </div>
+                    </div>
+
+                    <div class="rounded-lg border border-emerald-200 bg-white px-5 py-4">
+                        <div class="flex items-center justify-between gap-4 mb-2">
+                            <h3 class="text-slate-600">cachyos gaming</h3>
+                            <h4 class="font-semibold">33,000</h4>
+                        </div>
+                        <div class="h-2 w-full rounded-full bg-emerald-100">
+                            <div class="h-2 w-[45%] rounded-full bg-emerald-500"></div>
+                        </div>
+                    </div>
+
+                    <div class="rounded-lg border border-emerald-200 bg-white px-5 py-4">
+                        <div class="flex items-center justify-between gap-4 mb-2">
+                            <h3 class="text-slate-600">cachyos vs arch</h3>
+                            <h4 class="font-semibold">22,000</h4>
+                        </div>
+                        <div class="h-2 w-full rounded-full bg-emerald-100">
+                            <div class="h-2 w-[30%] rounded-full bg-emerald-500"></div>
+                        </div>
+                    </div>
+
+                    <div class="rounded-lg border border-emerald-200 bg-white px-5 py-4">
+                        <div class="flex items-center justify-between gap-4 mb-2">
+                            <h3 class="text-slate-600">cachyos kernel</h3>
+                            <h4 class="font-semibold">15,000</h4>
+                        </div>
+                        <div class="h-2 w-full rounded-full bg-emerald-100">
+                            <div class="h-2 w-[20%] rounded-full bg-emerald-500"></div>
+                        </div>
+                    </div>
+
+                    <div class="rounded-lg border border-emerald-200 bg-white px-5 py-4">
+                        <div class="flex items-center justify-between gap-4 mb-2">
+                            <h3 class="text-slate-600">cachyos installer</h3>
+                            <h4 class="font-semibold">9,000</h4>
+                        </div>
+                        <div class="h-2 w-full rounded-full bg-emerald-100">
+                            <div class="h-2 w-[12%] rounded-full bg-emerald-500"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="bg-emerald-100 px-6 pb-24 pt-8">
+            <div class="mx-auto max-w-6xl overflow-hidden rounded-3xl bg-linear-135 bg-slate-900 p-8 sm:p-14">
+                <div class="grid grid-cols-1 items-center gap-10 lg:grid-cols-2">
+                    <div class="text-white">
+                        <p class="text-emerald-300 font-medium pb-2">Join the team</p>
+                        <h2 class="text-3xl sm:text-4xl font-semibold pb-4">Want to help write the news?</h2>
+                        <h3 class="text-slate-200 pb-6">Share what's happening in the community and help other users
+                            stay up to date.</h3>
+
+                        <ul class="space-y-3 text-slate-100">
+                            <li class="flex items-center gap-3">
+                                <svg class="size-5 shrink-0 text-emerald-300" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                                    stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M5 13l4 4L19 7" />
+                                </svg>
+                                No experience needed
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <svg class="size-5 shrink-0 text-emerald-300" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                                    stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M5 13l4 4L19 7" />
+                                </svg>
+                                Write as much or as little as you like
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <svg class="size-5 shrink-0 text-emerald-300" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="3" stroke-linecap="round"
+                                    stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M5 13l4 4L19 7" />
+                                </svg>
+                                Get credit for your articles
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="rounded-2xl bg-white p-8 text-center">
+                        <h2 class="text-2xl font-semibold text-slate-800 pb-2">Ready to start?</h2>
+                        <h3 class="text-slate-600 pb-6">It only takes a minute to sign up as a contributor.</h3>
+                        <a href="#"
+                            class="inline-block w-full rounded-lg bg-emerald-600 px-8 py-3 font-medium text-white">Become
+                            a contributor</a>
+                        <a href="#" class="mt-3 inline-block text-sm text-slate-500 underline">Read the writing
+                            guidelines</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-white border-t border-cyan-100 px-6 py-16 flex flex-col justify-center items-center">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 w-full max-w-6xl gap-10 lg:gap-24 text-start">
+            <div class="flex flex-col space-y-2 sm:col-span-2 lg:col-span-1">
+                <a href="./index.html" class="flex items-center gap-4"><img class="size-10" src="./images/logo.svg"
+                        alt="CachyOS Logo">
+                    <h1 class="text-slate-800 text-2xl font-semibold">CachyInfo</h1>
+                </a>
+                <h2 class="text-slate-600">Everything you need to know about CachyOS, the fast and user friendly
+                    Arch-based distro.</h2>
+            </div>
+            <div class="flex flex-col space-y-2">
+                <div class="text-black font-semibold">Resources</div>
+                <a href="https://wiki.cachyos.org" target="_blank" rel="noopener" class="text-slate-600">Wiki</a>
+                <a href="https://github.com/CachyOS" target="_blank" rel="noopener" class="text-slate-600">Github</a>
+                <a href="./forums.html" class="text-slate-600">Forum</a>
+                <a href="./download.html" class="text-slate-600">Download</a>
+            </div>
+            <div class="flex flex-col space-y-2">
+                <div class="text-black font-semibold">Legal</div>
+                <a href="#" class="text-slate-600">Terms of Service</a>
+                <a href="#" class="text-slate-600">Privacy Policy</a>
+                <a href="#" class="text-slate-600">Contact</a>
+            </div>
+        </div>
+        <div class="mt-12 sm:mt-16">
+            <p class="text-slate-600 text-center">&copy; 2026 CachyInfo.com. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const menuButton = document.getElementById("menu-button");
+        const mobileMenu = document.getElementById("mobile-menu");
+        const iconOpen = document.getElementById("icon-open");
+        const iconClose = document.getElementById("icon-close");
+
+        menuButton.addEventListener("click", () => {
+            const isOpen = !mobileMenu.classList.contains("hidden");
+
+            mobileMenu.classList.toggle("hidden");
+            iconOpen.classList.toggle("hidden");
+            iconClose.classList.toggle("hidden");
+            menuButton.setAttribute("aria-expanded", String(!isOpen));
+        });
+    </script>
+</body>
+
+</html>
