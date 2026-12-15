@@ -197,6 +197,35 @@
         </div>
         <p class="copyright">&copy; 2026 EngineSoft.com. All rights reserved.</p>
     </footer>
+
+    <script>
+        const slides = document.querySelectorAll(".slider .slide");
+        const dots = document.querySelectorAll(".slider .dot");
+        let current = 0;
+        let timer;
+
+        function showSlide(index) {
+            slides[current].classList.remove("active");
+            dots[current].classList.remove("active");
+            current = (index + slides.length) % slides.length;
+            slides[current].classList.add("active");
+            dots[current].classList.add("active");
+        }
+
+        function startTimer() {
+            clearInterval(timer);
+            timer = setInterval(() => showSlide(current + 1), 3000);
+        }
+
+        dots.forEach((dot, i) => {
+            dot.addEventListener("click", () => {
+                showSlide(i);
+                startTimer();
+            });
+        });
+
+        startTimer();
+    </script>
 </body>
 
 </html>
